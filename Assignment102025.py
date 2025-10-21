@@ -1,1 +1,2 @@
-print("Il tuo sguardo calma le onde")
+print("Il tuo sguardo calma le onde stanotte")
+print("Non ti fidi di me, sei già andata oltre I miei idoli sbandavano, seguivo le orme Finché è inferno o paradiso, ah, al bivio È da un po' che non sorrido, ah, I need you Sei andata via col mio respiro")
